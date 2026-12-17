@@ -51,7 +51,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#15181d",
+  themeColor: "#0f172a",
 };
 
 /** Organization / LocalBusiness structured data shared by every page. */
